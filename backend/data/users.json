@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1758642204983",
+    "email": "admin@demo.com",
+    "passwordHash": "$2a$10$skiuVJ6fVOIN2W2Kms6NcO5KXGbN6JKmOPGon.PHXi0h0eBUUvkrm"
+  },
+  {
+    "id": "1758736689674",
+    "email": "muskan@test.com",
+    "passwordHash": "$2a$10$rovDZbOt0Pn2XKjMgpeDEujJ.gKTwDJJe0X67l7qhKA32G1RmbQxa"
+  },
+  {
+    "id": "1758782267392",
+    "email": "muskan@gmail.com",
+    "passwordHash": "$2a$10$Az8WwvVDhiTJVGkahzQpSO12b3GujRdppscuUPPyneYVdQwKVM.Py"
+  }
+]
